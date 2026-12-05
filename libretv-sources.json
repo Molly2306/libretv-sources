@@ -1,0 +1,62 @@
+{
+  "name": "LibreTV 自用源清单",
+  "version": 3,
+  "updatedAt": "2026-12-05",
+  "note": "用户指定 9 个资源站的采集接口；改动此文件后 App/网页会在下次自动同步时更新",
+  "sources": [
+    {
+      "name": "爱奇艺资源",
+      "url": "https://iqiyizy.com/api.php/provide/vod/",
+      "detail": "https://iqiyizy.com",
+      "isAdult": false
+    },
+    {
+      "name": "极速资源",
+      "url": "https://www.jisuzy.com/api.php/provide/vod/",
+      "detail": "https://www.jisuzy.com",
+      "isAdult": false
+    },
+    {
+      "name": "百度资源",
+      "url": "https://bdzy1.com/api.php/provide/vod/at/json/",
+      "detail": "https://bdzy1.com",
+      "isAdult": false
+    },
+    {
+      "name": "红牛资源",
+      "url": "https://www.hongniuzy2.com/api.php/provide/vod/at/json/",
+      "detail": "https://www.hongniuzy2.com",
+      "isAdult": false
+    },
+    {
+      "name": "光速资源",
+      "url": "https://api.guangsuapi.com/api.php/provide/vod/",
+      "detail": "https://www.guangsuzy.com",
+      "isAdult": false
+    },
+    {
+      "name": "无尽资源",
+      "url": "https://api.wujinapi.com/api.php/provide/vod/",
+      "detail": "https://www.wujinzy.com",
+      "isAdult": false
+    },
+    {
+      "name": "U酷资源",
+      "url": "https://api.ukuapi88.com/api.php/provide/vod/",
+      "detail": "https://ukuzy.com",
+      "isAdult": false
+    },
+    {
+      "name": "新浪资源",
+      "url": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/",
+      "detail": "https://xinlangzy.com",
+      "isAdult": false
+    },
+    {
+      "name": "1080资源",
+      "url": "https://api.1080zyku.com/inc/apijson.php",
+      "detail": "https://www.1080zyk.com",
+      "isAdult": false
+    }
+  ]
+}
