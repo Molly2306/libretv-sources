@@ -1,8 +1,8 @@
 {
   "name": "LibreTV 自用源清单",
-  "version": 3,
+  "version": 4,
   "updatedAt": "2026-12-05",
-  "note": "用户指定 9 个资源站的采集接口；改动此文件后 App/网页会在下次自动同步时更新",
+  "note": "前 9 条是用户指定的资源站；后面标「补充」的来自社区清单里实测可用、非成人、且与前者不重复的站。改动此文件后 App 12 小时内、网页 24 小时内自动同步",
   "sources": [
     {
       "name": "爱奇艺资源",
@@ -25,7 +25,7 @@
     {
       "name": "红牛资源",
       "url": "https://www.hongniuzy2.com/api.php/provide/vod/at/json/",
-      "detail": "https://www.hongniuzy2.com",
+      "detail": "https://hongniuziyuan.com",
       "isAdult": false
     },
     {
@@ -56,6 +56,60 @@
       "name": "1080资源",
       "url": "https://api.1080zyku.com/inc/apijson.php",
       "detail": "https://www.1080zyk.com",
+      "isAdult": false
+    },
+    {
+      "name": "非凡资源（补充）",
+      "url": "https://api.ffzyapi.com/api.php/provide/vod/",
+      "detail": "https://www.ffzy.tv",
+      "isAdult": false
+    },
+    {
+      "name": "猫眼资源（补充）",
+      "url": "https://api.maoyanapi.top/api.php/provide/vod/",
+      "detail": "https://www.maoyanzy.com",
+      "isAdult": false
+    },
+    {
+      "name": "360资源（补充）",
+      "url": "https://360zyzz.com/api.php/provide/vod/",
+      "detail": "https://360zyzz.com",
+      "isAdult": false
+    },
+    {
+      "name": "茅台资源（补充）",
+      "url": "https://caiji.maotaizy.cc/api.php/provide/vod/",
+      "detail": "https://mtzy.me",
+      "isAdult": false
+    },
+    {
+      "name": "最大资源（补充）",
+      "url": "https://api.zuidapi.com/api.php/provide/vod/",
+      "detail": "https://www.zuidazy.com",
+      "isAdult": false
+    },
+    {
+      "name": "金鹰资源（补充）",
+      "url": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
+      "detail": "https://jyzyapi.com",
+      "isAdult": false
+    },
+    {
+      "name": "虎牙资源（补充）",
+      "url": "https://www.huyaapi.com/api.php/provide/vod/",
+      "detail": "https://www.huyaapi.com",
+      "isAdult": false
+    },
+    {
+      "name": "优质资源（补充）",
+      "url": "https://api.yyzy-tv.vip/inc/apijson.php",
+      "detail": "https://api.yyzy-tv.vip",
+      "isAdult": false
+    },
+    {
+      "name": "麒麟资源（补充）",
+      "url": "https://www.qlys.cc/api.php/provide/vod/",
+      "detail": "https://www.qlys.cc",
       "isAdult": false
     }
   ]
