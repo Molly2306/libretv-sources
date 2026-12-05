@@ -1,0 +1,70 @@
+{
+  "name": "LibreTV 源站档案（发布页 → 采集接口）",
+  "updatedAt": "2026-12-05",
+  "howToUse": "每周巡检任务读这个文件：homepage 是用户给的发布页（首页），api 是实测出来的苹果 CMS 采集接口。某个 api 挂了，先回 homepage / homepage + /help/ 找新接口；homepage 本身打不开，再用搜索找该站的新发布页，找到后更新本文件的 homepage 和 api 两处，并同步到 libretv-sources.json。",
+  "providers": [
+    {
+      "key": "aqy",
+      "name": "爱奇艺资源",
+      "homepage": "https://iqiyizy.com/",
+      "api": "https://iqiyizy.com/api.php/provide/vod/",
+      "status": "ok"
+    },
+    {
+      "key": "jszy",
+      "name": "极速资源",
+      "homepage": "https://www.jisuzy.com/",
+      "api": "https://www.jisuzy.com/api.php/provide/vod/",
+      "status": "ok"
+    },
+    {
+      "key": "bdzy",
+      "name": "百度资源",
+      "homepage": "https://bdzy1.com/",
+      "api": "https://bdzy1.com/api.php/provide/vod/at/json/",
+      "status": "ok"
+    },
+    {
+      "key": "hongniu",
+      "name": "红牛资源",
+      "homepage": "https://hongniuziyuan.com/",
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/at/json/",
+      "status": "ok"
+    },
+    {
+      "key": "guangsu",
+      "name": "光速资源",
+      "homepage": "https://www.guangsuzy.com/",
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+      "status": "ok"
+    },
+    {
+      "key": "wujin",
+      "name": "无尽资源",
+      "homepage": "https://www.wujinzy.com/",
+      "api": "https://api.wujinapi.com/api.php/provide/vod/",
+      "status": "ok"
+    },
+    {
+      "key": "uku",
+      "name": "U酷资源",
+      "homepage": "https://ukuzy.com/",
+      "api": "https://api.ukuapi88.com/api.php/provide/vod/",
+      "status": "ok"
+    },
+    {
+      "key": "xinlang",
+      "name": "新浪资源",
+      "homepage": "https://xinlangzy.com/",
+      "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/",
+      "status": "unreachable"
+    },
+    {
+      "key": "zyk1080",
+      "name": "1080资源",
+      "homepage": "https://www.1080zyk.com/",
+      "api": "https://api.1080zyku.com/inc/apijson.php",
+      "status": "unreachable"
+    }
+  ]
+}
