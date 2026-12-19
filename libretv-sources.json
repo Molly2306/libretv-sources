@@ -1,7 +1,7 @@
 {
   "name": "LibreTV 自用源清单",
-  "version": 5,
-  "updatedAt": "2026-12-14",
+  "version": 6,
+  "updatedAt": "2026-12-19",
   "note": "前 9 条是用户指定的资源站；后面标「补充」的来自社区清单里实测可用、非成人、且与前者不重复的站。改动此文件后 App 12 小时内、网页 24 小时内自动同步",
   "sources": [
     {
@@ -110,6 +110,18 @@
       "name": "麒麟资源（补充）",
       "url": "https://www.qlys.cc/api.php/provide/vod/",
       "detail": "https://www.qlys.cc",
+      "isAdult": false
+    },
+    {
+      "name": "吉吉资源（补充）",
+      "url": "https://caiji.jjzyapi.com/api.php/provide/vod/",
+      "detail": "https://caiji.jjzyapi.com",
+      "isAdult": false
+    },
+    {
+      "name": "豪华资源（补充）",
+      "url": "https://hhzyapi.com/api.php/provide/vod/",
+      "detail": "https://www.haohuazy.com",
       "isAdult": false
     }
   ]
